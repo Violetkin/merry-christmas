@@ -730,11 +730,6 @@ const ChristmasTreeCanvas: React.FC<ChristmasTreeCanvasProps> = ({ setStatus, ui
         <video ref={videoRef} className="w-full h-full object-cover opacity-60 absolute top-0 left-0" autoPlay playsInline muted />
         <canvas ref={skeletonCanvasRef} className="absolute top-0 left-0 w-full h-full z-10" />
       </div>
-
-      {/* Loading Overlay */}
-      <div id="loading" className="absolute top-1/2 left-1/2 -translate-x-1/2 -translate-y-1/2 text-[#3FD7C4] text-xl tracking-[0.2em] z-50 pointer-events-none animate-pulse">
-        CRYSTALLIZING...
-      </div>
     </div>
   );
 };
