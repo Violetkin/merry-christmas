@@ -1,0 +1,7 @@
+{
+  "name": "Dreamy Blue Christmas Tree",
+  "description": "A 3D interactive jewel Christmas tree with a dreamy blue and purple fantasy theme, controlled by hand gestures.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
